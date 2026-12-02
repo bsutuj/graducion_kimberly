@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Graduación | Psicología</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img class="hero-bg" id="heroPhoto" src="imagenes/graduacion.jpeg" alt="Mi Graduación">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">PSICOLOGÍA</p>
+      <h1 class="hero-title" id="gradTitle">MI GRADUACIÓN</h1>
+      <p class="hero-subtitle" id="gradName"></p>
+      <div class="music-box">
+        <p class="music-label" id="songTitle">🎶 Reproducir</p>
+        <button type="button" id="btnMusic" class="music-btn">▶ Reproducir canción</button>
+        <audio id="bgMusic" preload="none"></audio>
+      </div>
+    </div>
+  </header>
+
+  <!-- CUENTA REGRESIVA -->
+  <section class="section countdown-section">
+    <h2 class="section-heading">✨ Cuenta Regresiva ✨</h2>
+    <div class="countdown" id="countdown">
+      <div class="cd-card">
+        <span id="days">00</span>
+        <small>Días</small>
+      </div>
+      <div class="cd-card">
+        <span id="hours">00</span>
+        <small>Horas</small>
+      </div>
+      <div class="cd-card">
+        <span id="minutes">00</span>
+        <small>Minutos</small>
+      </div>
+      <div class="cd-card">
+        <span id="seconds">00</span>
+        <small>Segundos</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRASE -->
+  <section class="section">
+    <blockquote class="quote-card" id="mainQuote">
+      "Entender lo que nos mueve es el comienzo de todo cambio."
+    </blockquote>
+  </section>
+
+  <!-- FECHA Y HORA -->
+  <section class="section">
+    <div class="info-card">
+      <div class="badge-icon">📅</div>
+      <h2 class="card-title">Fecha y Hora</h2>
+
+      <div class="detail-row">
+        <span class="mini-icon">🗓️</span>
+        <span id="eventDateText">Sábado, 12 de diciembre de 2026</span>
+      </div>
+
+      <div class="detail-row">
+        <span class="mini-icon">🕒</span>
+        <span id="eventTimeText">4:00 p. m.</span>
+      </div>
+
+      <button type="button" id="btnCalendar" class="btn-gold">
+        📅 Agregar al Calendario
+      </button>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="section">
+    <div class="info-card">
+      <div class="badge-icon">📍</div>
+      <h2 class="card-title">Ubicación</h2>
+
+      <p class="place-label">RESTAURANTE ALEBRIJE</p>
+      <h3 class="place-city">Momostenango</h3>
+      <p class="place-address">
+        2HWV+23R, Momostenango, Guatemala<br>
+        Restaurante Alebrije<br>
+        Segundo nivel del banco azteca zona 2
+      </p>
+
+      <a id="mapLink" class="btn-gold" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&query=2HWV%2B23R%2C+Momostenango%2C+Guatemala">
+        🗺️ Ver mapa
+      </a>
+    </div>
+  </section>
+
+  <!-- CÓDIGO DE VESTIMENTA -->
+  <section class="section">
+    <div class="info-card">
+      <div class="badge-icon">👔</div>
+      <h2 class="card-title">Código de Vestimenta</h2>
+      <div class="dress-pill">
+        <span class="mini-icon">👕</span>
+        <strong id="dressCodeText">Formal</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMACIÓN DE ASISTENCIA (CONECTADA A TU APPS SCRIPT VIA NETLIFY) -->
+  <section class="section rsvp-section">
+    <div class="info-card rsvp-card">
+      <div class="badge-icon">✉️</div>
+      <h2 class="card-title">Confirmar Asistencia</h2>
+      <p class="rsvp-deadline" id="rsvpDeadlineText">
+        Confirma antes del 6 de diciembre.
+      </p>
+
+      <div id="grupoInfo" class="grupo-info"></div>
+      <div id="resultado" class="resultado"></div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="section">
+    <div class="closing-card">
+      <div class="closing-emoji">🎉</div>
+      <p class="closing-quote">
+        "¡Te espero para celebrar este gran sueño cumplido!"
+      </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
