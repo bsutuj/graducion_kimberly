@@ -1,5 +1,5 @@
 export async function handler(event) {
-  const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzjrLlQQoF3Ho_mUsZFK7QTRoMaSQ9HZ02iOdh2OI2wkoLrinsaBgXw9ZvJGWmqJEQJ/exec";
+  const APPS_SCRIPT_URL = "https://script.google.com/a/macros/miumg.edu.gt/s/AKfycbzjrLlQQoF3Ho_mUsZFK7QTRoMaSQ9HZ02iOdh2OI2wkoLrinsaBgXw9ZvJGWmqJEQJ/exec";
 
   const corsHeaders = {
     "Access-Control-Allow-Origin": "*",
